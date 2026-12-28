@@ -1,6 +1,6 @@
 # Homebrew Tap
 
-Homebrew formulae for personal tools.
+Homebrew formulae and casks for personal tools.
 
 ## Usage
 
@@ -12,6 +12,7 @@ brew install monitor
 brew install nobin
 brew install rss-feed
 brew install web-receipts
+brew install --cask monitor-app
 ```
 
 ## Adding a New Formula
@@ -39,6 +40,15 @@ brew install web-receipts
    `update-formula.sh` script checks for `<asset-url>.sha256` first and
    downloads the full asset to compute the checksum only as a fallback.
 
+## Adding a New Cask
+
+Create `Casks/<app>.rb` with a single `url` that contains `#{version}`, and
+follow steps 2 to 4 above with the cask's name in place of `<tool>`. Then add
+the cask to the `workflow_dispatch` choice list in
+`.github/workflows/update-formula.yml`. If the app's repo and the cask have
+different names, also set `REPO` for the cask in that file's "Resolve version"
+step.
+
 ## Available Formulae
 
 | Formula | Description |
@@ -49,3 +59,9 @@ brew install web-receipts
 | [nobin](https://github.com/jandubois/nobin) | Scan a directory tree for files containing non-printable or invisible characters |
 | [rss-feed](https://github.com/jandubois/rss-feed) | Generate RSS feeds from websites |
 | [web-receipts](https://github.com/jandubois/web-receipts) | Save the current browser tab as a PDF receipt |
+
+## Available Casks
+
+| Cask | Description |
+|------|-------------|
+| [monitor-app](https://github.com/jandubois/monitor#menu-bar-app) | Menu bar app that shows the state of your monitoring probes |
