@@ -1,6 +1,6 @@
 cask "monitor-app" do
-  version "0.6.2"
-  sha256 "4bd5304335123104ab561beb1a5ed6e74ac7553820314f8cb00703a13e5196c7"
+  version "0.6.3"
+  sha256 "f4d12631412a14c4daa004c92e110bf2b9472a1d4794408e48df3b7fc996eaae"
 
   url "https://github.com/jandubois/monitor/releases/download/v#{version}/monitor-app-darwin-arm64.zip"
   name "Monitor"
