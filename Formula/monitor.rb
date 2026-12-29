@@ -1,28 +1,28 @@
 class Monitor < Formula
   desc "Personal infrastructure monitoring with self-describing probes"
   homepage "https://github.com/jandubois/monitor"
-  version "0.8.0"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/jandubois/monitor/releases/download/v0.8.0/monitor-darwin-arm64"
-      sha256 "a8f17498a8b117b05877330fa19bcb5c747883729da1af9371b7c07998ac0c3a"
+      url "https://github.com/jandubois/monitor/releases/download/v0.9.0/monitor-darwin-arm64"
+      sha256 "3fe2dbd8ac154e400a5c131887e1bf50c4296623d1e51d4c79be6bdc60316237"
     end
     on_intel do
-      url "https://github.com/jandubois/monitor/releases/download/v0.8.0/monitor-darwin-amd64"
-      sha256 "785af5dde17a1de0e3e9d90b6ed5a501d5070ba9ca97cb11cc440efe7a1c2266"
+      url "https://github.com/jandubois/monitor/releases/download/v0.9.0/monitor-darwin-amd64"
+      sha256 "6e31fbfc1419f77dbcc2a0f52a2b90f34641a6177fb886bd0b9da0c6b579672f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jandubois/monitor/releases/download/v0.8.0/monitor-linux-arm64"
-      sha256 "45dd9e566a54b3bec677c393a16e5992850d292cbacdf8b9f4488f895f76451c"
+      url "https://github.com/jandubois/monitor/releases/download/v0.9.0/monitor-linux-arm64"
+      sha256 "45dd135b9d92ee2da2792e6cbcd5ed3aec24ace5bac48abfe513a32b438e736e"
     end
     on_intel do
-      url "https://github.com/jandubois/monitor/releases/download/v0.8.0/monitor-linux-amd64"
-      sha256 "21c936d962e98ffd5b65b69b5fa03fc0eab25bb8338f9585819d77bdd570fb5b"
+      url "https://github.com/jandubois/monitor/releases/download/v0.9.0/monitor-linux-amd64"
+      sha256 "31eeffd0727acdede45ec505b20b2c4abb25e4ffc32d7f65792d975da8392df7"
     end
   end
 
